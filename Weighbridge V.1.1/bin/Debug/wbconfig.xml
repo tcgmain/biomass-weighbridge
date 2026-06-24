@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<root>
+  <Connection value="MySql">
+    <host value="172.16.11.169" />
+    <database value="wb" />
+    <user value="root" />
+    <password value="6zjijiix6dztOcThj/rII3qsVhutYoPEGYw5Uf24sG0=" />
+  </Connection>
+
+  <Vms>
+    <filename value="\\192.168.100.11\VMS\V" />
+    <vmsIP value="172.16.11.162" />
+    <enable value="true" />
+  </Vms>
+  <WB>
+    <WBsurfix value="TKW1" />
+	<ContinuousReading value="false" />
+  </WB>
+</root>
