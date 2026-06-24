@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<root>
+  <Connection value="MySql">
+    <host value="172.16.11.169" />
+    <!--host value="localhost"/-->
+
+    <database value="wb" />
+    <!--database value="bwb12062026"/-->
+
+    <user value="root" />
+    <password value="6zjijiix6dztOcThj/rII3qsVhutYoPEGYw5Uf24sG0=" />
+  </Connection>
+
+  <Vms>
+    <filename value="\\192.168.100.11\VMS\V" />
+    <vmsIP value="172.16.11.162" />
+    <vmsIPFW value="192.168.150.27" />
+    <vmsIPSW value="192.168.150.28" />
+    <vmsLIDFW value="55" />
+    <vmsLIDSW value="56" />
+    <enable value="true" />
+  </Vms>
+
+  <WB>
+    <WBsurfix value="TKW1" />
+    <ContinuousReading value="True" />
+  </WB>
+</root>

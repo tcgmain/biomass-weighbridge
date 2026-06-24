@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|d:\\18-6-2026\\weighbridge v.1.1_tr.bio\\weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.2.csproj|solutionrelative:weighbridge v.1.1\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.1.csproj|D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F180EB85-18E0-4DB6-A1B3-EA517A72E55A}|Weighbridge V.1.1\\Weighbridge V.1.1.csproj|solutionrelative:weighbridge v.1.1\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.config",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\app.config",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\app.config",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\app.config",
+              "RelativeToolTip": "Weighbridge V.1.1\\app.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-08-06T05:05:25.573Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Functions.cs",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Functions.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Functions.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Functions.cs",
+              "RelativeToolTip": "Weighbridge V.1.1\\Functions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAACJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:33:37.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Home.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs [Design]",
+              "RelativeToolTip": "Weighbridge V.1.1\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T06:05:22.748Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Login.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Login.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Login.cs",
+              "RelativeToolTip": "Weighbridge V.1.1\\Login.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAApwGkAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T08:28:33.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Login.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Login.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Login.cs [Design]",
+              "RelativeToolTip": "Weighbridge V.1.1\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T08:28:28.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.cs",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Home.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs",
+              "RelativeToolTip": "Weighbridge V.1.1\\Home.cs",
+              "ViewState": "AQIAAHsDAAAAAAAAAAAiwPUCAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T10:02:28.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.Designer.cs",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.Designer.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Home.Designer.cs",
+              "ToolTip": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.Designer.cs",
+              "RelativeToolTip": "Weighbridge V.1.1\\Home.Designer.cs",
+              "ViewState": "AQIAAAACAAAAAAAAAAAwwBYCAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T05:14:33.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "D:\\18-6-2026\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs",
+              "RelativeDocumentMoniker": "Weighbridge V.1.1\\Home.cs",
+              "ToolTip": "E:\\janith wb\\Weighbridge V.1.1_TR.BIO\\Weighbridge V.1.1\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T06:10:17.957Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
